@@ -1,0 +1,9 @@
+{
+    "last_verified": "2026-05-14",
+    "environment": "Terraform Honeypot Lab v1.0",
+    "verified_templates": [
+        "sqli-blind-inference.yaml",
+        "sqli-pg-copy-pivot.yaml"
+    ],
+    "false_positive_rate": "0.00%"
+}

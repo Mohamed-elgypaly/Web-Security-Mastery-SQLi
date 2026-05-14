@@ -1,0 +1,29 @@
+{
+    "last_sync": "2026-05-14",
+    "total_sources_analyzed": 1,
+    "unique_skills_extracted": [
+        "Reviewing Code for SQL Injection",
+        "Testing for SQL Injection (OTG-INPVAL-005)",
+        "SQL Injection Auth Bypass Payloads",
+        "Blind SQL Injection",
+        "First, we must know what is XPath injection attack?",
+        "SQL Injection",
+        "SQL Injection Query Parameterization Cheat Sheet",
+        "TryHackMe",
+        "Bambdas Code Generator",
+        "Boolinezation",
+        "SQL Injection Injection Prevention Cheat Sheet",
+        "PortSwigger",
+        "BCheck Code Generator",
+        "Payloads for XPath Injection",
+        "Installation",
+        "Copy as JavaScript",
+        "What is an XML query or\u00a0XPath?",
+        "XML Crawling",
+        "Impact",
+        "Local File Inclusion / Path Traversal"
+    ],
+    "sources_list": [
+        null
+    ]
+}
